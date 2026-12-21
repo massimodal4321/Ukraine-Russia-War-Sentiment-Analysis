@@ -73,6 +73,16 @@
    "end": "2026-11-24",
    "verdict": "label breaks the rules: 'Ukraine strikes Russian ships in Libya'",
    "label": "Ukraine strikes Russian ships in Libya"
+  },
+  {
+   "names": [
+    "crimea",
+    "bridge",
+    "kerch"
+   ],
+   "end": "2026-12-20",
+   "verdict": "label breaks the rules: 'Ukraine strikes Kerch Bridge in Crimea'",
+   "label": "Ukraine strikes Kerch Bridge in Crimea"
   }
  ]
 }
