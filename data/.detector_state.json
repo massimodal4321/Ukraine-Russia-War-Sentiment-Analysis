@@ -83,6 +83,14 @@
    "end": "2026-12-20",
    "verdict": "label breaks the rules: 'Ukraine strikes Kerch Bridge in Crimea'",
    "label": "Ukraine strikes Kerch Bridge in Crimea"
+  },
+  {
+   "names": [
+    "spacex"
+   ],
+   "end": "2026-12-24",
+   "verdict": "significance: minor",
+   "label": "SpaceX restricts Starlink speed in Ukraine"
   }
  ]
 }
