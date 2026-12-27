@@ -281,6 +281,41 @@
      "outlet": "spokesman.com"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "label": "Finland intercepts Russian missile",
+   "tier": 2,
+   "origin": "auto",
+   "status": "live",
+   "added": "2026-12-27",
+   "evidence": [
+    {
+     "title": "Ukraine Says Home-Built FP-7 Missile Scores First Clean Hit",
+     "url": "https://www.hngn.com/articles/274227/20261223/ukraine-says-home-built-fp-7-missile-scores-first-clean-hit.htm",
+     "outlet": "hngn.com"
+    },
+    {
+     "title": "Finland Shoots Down Flying Object in Latest Security Scare",
+     "url": "https://www.chronicle.lu/category/international/65406-finland-shoots-down-flying-object-in-latest-security-scare",
+     "outlet": "chronicle.lu"
+    },
+    {
+     "title": "Finland haalt verdachte drone uit eigen luchtruim na urenlange achtervolging",
+     "url": "https://newsmonkey.be/finland-haalt-verdachte-drone-uit-eigen-luchtruim-na-urenlange-achtervolging/",
+     "outlet": "newsmonkey.be"
+    },
+    {
+     "title": "Finland fighter jet shoots down 'unmanned aircraft'",
+     "url": "https://www.standard.net.au/story/9413791/finland-fighter-jet-shoots-down-unmanned-aircraft/",
+     "outlet": "standard.net.au"
+    },
+    {
+     "title": "Trolig ukrainsk drone som ble skutt ned over Finland",
+     "url": "https://www.aftenposten.no/verden/i/WmqA7K/trolig-ukrainsk-drone-som-ble-skutt-ned-over-finland",
+     "outlet": "aftenposten.no"
+    }
+   ]
   }
  ]
 }

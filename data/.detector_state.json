@@ -91,6 +91,17 @@
    "end": "2026-12-24",
    "verdict": "significance: minor",
    "label": "SpaceX restricts Starlink speed in Ukraine"
+  },
+  {
+   "names": [
+    "finland",
+    "finlandia",
+    "stubb",
+    "missile"
+   ],
+   "end": "2026-12-26",
+   "verdict": "added",
+   "label": "Finland intercepts Russian missile"
   }
  ]
 }
