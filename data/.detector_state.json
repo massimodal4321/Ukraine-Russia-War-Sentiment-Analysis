@@ -102,6 +102,15 @@
    "end": "2026-12-26",
    "verdict": "added",
    "label": "Finland intercepts Russian missile"
+  },
+  {
+   "names": [
+    "year",
+    "ceasefire"
+   ],
+   "end": "2027-01-01",
+   "verdict": "label breaks the rules: 'Russia and Ukraine exchange prisoners'",
+   "label": "Russia and Ukraine exchange prisoners"
   }
  ]
 }
